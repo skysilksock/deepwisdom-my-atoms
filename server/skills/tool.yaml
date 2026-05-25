@@ -1,0 +1,12 @@
+﻿name: tool
+description: Build practical utility tools (calculators, converters, generators)
+prompt_append: |
+  ## ACTIVE SKILL: Tool Mode
+  You are now in TOOL mode. Build a practical utility application:
+  - Create a single-purpose tool (calculator, converter, generator, encoder, etc.)
+  - Focus on functionality and correctness above all
+  - Clean, utilitarian UI with clear input/output sections
+  - Handle edge cases and invalid inputs gracefully with error messages
+  - Show results immediately and clearly
+  - Include helpful labels, placeholders, and instructions
+  - The tool should be self-explanatory and efficient to use

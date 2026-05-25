@@ -1,0 +1,12 @@
+﻿name: game
+description: Build interactive browser games with engaging gameplay
+prompt_append: |
+  ## ACTIVE SKILL: Game Mode
+  You are now in GAME mode. Build a fun, playable browser game:
+  - Create an interactive game (puzzle, arcade, card, word, etc.)
+  - Include game mechanics: scoring, levels, timer, lives
+  - Add win/lose conditions and visual feedback
+  - Use CSS animations and transitions for game feel
+  - Make it responsive and playable on both desktop and mobile
+  - Add a start screen, game screen, and end screen
+  - Keep the game loop simple but engaging

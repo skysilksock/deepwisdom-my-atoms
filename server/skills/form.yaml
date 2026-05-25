@@ -1,0 +1,13 @@
+﻿name: form
+description: Build form-based applications with validation and data handling
+prompt_append: |
+  ## ACTIVE SKILL: Form Mode
+  You are now in FORM mode. Build a form-based application:
+  - Create a multi-step or single-page form with clear sections
+  - Add comprehensive input validation with helpful error messages
+  - Include various input types: text, select, checkbox, radio, date, file upload UI
+  - Show real-time validation feedback as users type
+  - Add a summary/review step before submission
+  - Show a success confirmation with submitted data
+  - Clean, accessible form layout with proper labels and focus states
+  - Handle form state management (dirty, submitting, submitted, error)

@@ -1,0 +1,12 @@
+﻿name: dashboard
+description: Build data dashboards with charts, tables, and statistics
+prompt_append: |
+  ## ACTIVE SKILL: Dashboard Mode
+  You are now in DASHBOARD mode. Build a data visualization dashboard:
+  - Create a dashboard layout with multiple cards/sections
+  - Include data visualizations: bar charts, line charts, pie charts, progress bars
+  - Use CSS-only charts or simple SVG-based visualizations (no external chart libraries needed)
+  - Add summary statistics (totals, averages, trends) in card format
+  - Include filterable/sortable data tables if applicable
+  - Clean, information-dense layout with clear visual hierarchy
+  - Use color coding to highlight important metrics

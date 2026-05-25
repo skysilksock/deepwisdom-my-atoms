@@ -1,0 +1,13 @@
+﻿name: design
+description: Focus on polished UI/UX design with stunning visual details
+prompt_append: |
+  ## ACTIVE SKILL: Design Mode
+  You are now in DESIGN mode. Go all-in on visual quality:
+  - Create beautiful, polished, production-grade UI
+  - Add smooth CSS animations and transitions (hover effects, loading states, micro-interactions)
+  - Use creative color palettes that feel intentional, not generic
+  - Prioritize professional typography (font sizes, weights, letter-spacing)
+  - Add thoughtful whitespace and layout composition
+  - Include subtle shadows, gradients, or glassmorphism where appropriate
+  - Make it look like a shipped product, not a prototype
+  - The visual design should be the #1 priority
